@@ -3,7 +3,7 @@ import React from 'react'
 
 const About = () => {
   return (
-    <div>
+    <div className='flex w-96'>
       <nav className="bg-black text-white px-8 py-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
 
